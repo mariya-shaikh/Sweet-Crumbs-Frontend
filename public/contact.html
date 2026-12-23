@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Sweet Crumbs</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Sweet Crumbs</a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="cakes.html">Our Cakes</a>
+            <a href="about.html">About</a>
+            <a href="how-to-order.html">How to Order</a>
+            <a href="custom-cakes.html">Custom Cakes</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="branches.html">Branches</a>
+            <a href="index.html#testimonials">Reviews</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <a href="cakes.html" class="main-btn">Order Now</a>
+    </nav>
+</header>
+
+<main class="contact-page">
+
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <p class="contact-tagline">WE'D LOVE TO HEAR FROM YOU</p>
+            <h1>Let's Talk Cake!</h1>
+            <p>
+                Have a question, suggestion or special request?
+                Get in touch with our team. We are happy to help
+                make your celebrations sweeter.
+            </p>
+            <a href="#contact-form" class="main-btn">Send Us A Message</a>
+        </div>
+
+        <div class="contact-hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=1000"
+                alt="Fresh bakery treats">
+        </div>
+    </section>
+
+    <section class="contact-info-section">
+        <div class="contact-section-heading">
+            <p class="contact-tagline">GET IN TOUCH</p>
+            <h2>We Are Here To Help</h2>
+            <p>We would love to make your special moments sweeter.</p>
+        </div>
+
+        <div class="contact-info-grid">
+
+            <div class="contact-info-card">
+                <div class="contact-icon">☎</div>
+                <h3>Phone</h3>
+                <p>Have a question about an order? Our team is happy to help.</p>
+                <span>Contact details available on request.</span>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">✉</div>
+                <h3>Email</h3>
+                <p>Share your questions, suggestions and feedback with us.</p>
+                <span>We look forward to hearing from you.</span>
+            </div>
+
+            <div class="contact-info-card">
+                <div class="contact-icon">⌖</div>
+                <h3>Our Branches</h3>
+                <p>Visit Sweet Crumbs at one of our three branches.</p>
+                <span>Kurla, Andheri and Bandra</span>
+                <a href="branches.html" class="contact-text-link">Explore Our Branches →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact-form-section" id="contact-form">
+        <div class="contact-form-intro">
+            <p class="contact-tagline">YOUR FEEDBACK MATTERS</p>
+            <h2>Send Us A Message</h2>
+            <p>
+                Have something on your mind? Fill out the form
+                and share your thoughts with the Sweet Crumbs team.
+            </p>
+
+            <div class="contact-note">
+                <h3>Let's make something sweet!</h3>
+                <p>
+                    Whether it's a question, an idea or feedback,
+                    we are always glad to hear from you.
+                </p>
+            </div>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+
+            <div class="contact-form-grid">
+
+                <div class="contact-field">
+                    <label for="contact-name">Full Name</label>
+                    <input
+                        type="text"
+                        id="contact-name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="contact-field">
+                    <label for="contact-email">Email Address</label>
+                    <input
+                        type="email"
+                        id="contact-email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required>
+                </div>
+
+                <div class="contact-field">
+                    <label for="contact-phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="contact-phone"
+                        name="phone"
+                        placeholder="Enter your phone number">
+                </div>
+
+                <div class="contact-field">
+                    <label for="contact-subject">Subject</label>
+                    <select id="contact-subject" name="subject" required>
+                        <option value="">Select a subject</option>
+                        <option value="General Enquiry">General Enquiry</option>
+                        <option value="Order Related">Order Related</option>
+                        <option value="Custom Cake Request">Custom Cake Request</option>
+                        <option value="Feedback">Feedback</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="contact-field contact-message-field">
+                    <label for="contact-message">Your Message</label>
+                    <textarea
+                        id="contact-message"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="main-btn contact-submit">
+                Send Message
+            </button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <h2>Sweet Crumbs</h2>
+    <p>Making every celebration sweeter, one cake at a time.</p>
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="cakes.html">Our Cakes</a> |
+        <a href="branches.html">Branches</a>
+    </p>
+    <p>© 2026 Sweet Crumbs. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

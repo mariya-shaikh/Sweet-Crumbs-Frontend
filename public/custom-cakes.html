@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Cakes | Sweet Crumbs</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">Sweet Crumbs</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="cakes.html">Our Cakes</a>
+            <a href="about.html">About</a>
+            <a href="how-to-order.html">How to Order</a>
+            <a href="custom-cakes.html">Custom Cakes</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="branches.html">Branches</a>
+            <a href="index.html#testimonials">Reviews</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <a href="cakes.html" class="main-btn">Order Now</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="custom-hero">
+        <div class="custom-hero-content">
+            <p class="tagline">MADE JUST FOR YOU</p>
+            <h1>Your Dream Cake,<br>Our Creation</h1>
+            <p>
+                Birthdays, anniversaries and special celebrations
+                deserve a cake as unique as your story.
+                Share your idea and let us make it special!
+            </p>
+            <a href="#custom-form" class="main-btn">Create Your Cake</a>
+        </div>
+        <div class="custom-hero-image">
+            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?w=900"
+                 alt="Beautiful custom celebration cake">
+        </div>
+    </section>
+
+    <section class="custom-process">
+        <div class="custom-heading">
+            <p class="tagline">YOUR IDEAS, OUR BAKING</p>
+            <h2>Design Your Special Cake</h2>
+            <p>Three simple steps to create something unforgettable.</p>
+        </div>
+
+        <div class="custom-process-grid">
+            <div class="custom-process-card">
+                <span>01</span>
+                <h3>Choose Your Flavour</h3>
+                <p>Chocolate, vanilla, strawberry, butterscotch and more.</p>
+            </div>
+
+            <div class="custom-process-card">
+                <span>02</span>
+                <h3>Select Your Design</h3>
+                <p>Share your favourite colours, theme and decoration ideas.</p>
+            </div>
+
+            <div class="custom-process-card">
+                <span>03</span>
+                <h3>Share Your Details</h3>
+                <p>Tell us your contact details and celebration date.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="custom-inquiry" id="custom-form">
+        <div class="custom-heading">
+            <p class="tagline">LET'S CREATE SOMETHING SWEET</p>
+            <h2>Custom Cake Inquiry</h2>
+            <p>Tell us what you have in mind. We would love to hear your idea!</p>
+        </div>
+
+        <form class="custom-form" action="#" method="post">
+            <div class="custom-form-grid">
+
+                <div class="custom-field">
+                    <label for="customer-name">Your Name</label>
+                    <input type="text" id="customer-name" name="name"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="custom-field">
+                    <label for="customer-phone">Phone Number</label>
+                    <input type="tel" id="customer-phone" name="phone"
+                           placeholder="Enter your phone number"
+                           pattern="[0-9]{10}" maxlength="10" required>
+                </div>
+
+                <div class="custom-field">
+                    <label for="cake-flavour">Choose Cake Flavour</label>
+                    <select id="cake-flavour" name="flavour" required>
+                        <option value="">Select a flavour</option>
+                        <option>Chocolate</option>
+                        <option>Vanilla</option>
+                        <option>Strawberry</option>
+                        <option>Butterscotch</option>
+                        <option>Fresh Fruit</option>
+                    </select>
+                </div>
+
+                <div class="custom-field">
+                    <label for="cake-size">Cake Size</label>
+                    <select id="cake-size" name="size" required>
+                        <option value="">Select cake size</option>
+                        <option>Half Kg</option>
+                        <option>1 Kg</option>
+                        <option>2 Kg</option>
+                        <option>3 Kg</option>
+                    </select>
+                </div>
+
+                <div class="custom-field custom-field-full">
+                    <label for="celebration-date">Required Date</label>
+                    <input type="date" id="celebration-date" name="date" required>
+                </div>
+
+                <div class="custom-field custom-field-full">
+                    <label for="cake-message">Describe Your Cake Design</label>
+                    <textarea id="cake-message" name="message" rows="5"
+                              placeholder="Tell us about your cake theme, colours, decoration and special message..."></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="main-btn custom-submit">
+                Submit Inquiry
+            </button>
+        </form>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <h2>Sweet Crumbs</h2>
+    <p>Making every celebration sweeter, one cake at a time.</p>
+    <p>
+        <a href="index.html">Home</a> |
+        <a href="cakes.html">Our Cakes</a> |
+        <a href="contact.html">Contact</a>
+    </p>
+    <p>© 2026 Sweet Crumbs. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
